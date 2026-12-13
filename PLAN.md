@@ -105,7 +105,7 @@ src/
     Icons.tsx         inline SVG icons (no icon font/library)
   styles/             one CSS file per section + global/responsive/reveal
 public/
-  صورة شخصية.jpeg         real portrait, face unchanged
+  profile.jpg         real portrait, face unchanged
   favicon.svg         MA monogram
 ```
 
