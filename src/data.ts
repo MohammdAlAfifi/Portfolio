@@ -81,6 +81,22 @@ export const education: Credential[] = [
   },
   {
     kind: 'Certification',
+    title: 'Artificial Intelligence — training course',
+    institution: 'Islamic University of Gaza · IEEE Student Branch',
+    detail:
+      '24-hour online training course presented by Dr Rowanda Ahmed, part of the “getting back to learning” initiative — eight 3-hour sessions via Zoom.',
+    period: '23 July – 15 August 2024',
+  },
+  {
+    kind: 'Certification',
+    title: 'International Computer Driving License (ICDL)',
+    institution: 'Islamic University of Gaza — CSCED',
+    detail:
+      '50-hour training course completed at the Community Service & Continuing Education Deanship.',
+    period: '15 August – 1 October 2023',
+  },
+  {
+    kind: 'Certification',
     title: 'English Language — Level 12',
     institution: 'Smart International Center',
     detail:
