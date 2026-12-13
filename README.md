@@ -20,7 +20,7 @@ and continuously learning with every new project.
 ├── index.html              # Vite entry page
 ├── vite.config.ts          # base '/Portfolio/', build output -> docs/
 ├── public/
-│   ├── profile.jpg         # portrait photo
+│   ├── Profile.jpeg         # portrait photo
 │   └── favicon.svg         # MA monogram
 └── src/
     ├── main.tsx            # app entry, imports all CSS files

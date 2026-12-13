@@ -47,7 +47,7 @@ export default function Hero() {
         <figure className="portrait reveal in d2">
           <div className="portrait-frame">
             <img
-              src={`${import.meta.env.BASE_URL}profile.jpg`}
+              src={`${import.meta.env.BASE_URL}Profile.jpeg`}
               alt="Portrait of Mohammed Alafifi"
               width={413}
               height={531}
