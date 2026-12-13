@@ -1,0 +1,107 @@
+@media (max-width: 900px) {
+  .hero {
+    padding: 56px 0 60px;
+  }
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 52px;
+  }
+  .portrait {
+    justify-self: center;
+    width: min(238px, 66vw);
+  }
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+  .credential-grid {
+    grid-template-columns: 1fr;
+  }
+  .case {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .skill-groups {
+    grid-template-columns: 1fr;
+  }
+  .project {
+    grid-template-columns: 1fr;
+    padding: 34px 26px;
+    gap: 6px;
+  }
+  .project .idx {
+    font-size: 32px;
+  }
+  .features {
+    grid-template-columns: 1fr;
+  }
+  section {
+    padding: 64px 0;
+  }
+  .hero-actions .hero-text-link {
+    justify-content: center;
+  }
+  nav.links {
+    display: none;
+  }
+  .sec-head .note {
+    display: none;
+  }
+}
+@media (max-width: 480px) {
+  .wrap {
+    padding: 0 20px;
+  }
+  .brand .bname span {
+    display: none;
+  }
+  .hero-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .hero-actions .btn {
+    justify-content: center;
+    white-space: nowrap;
+    padding: 14px 16px;
+  }
+  .hero-actions .btn:first-child {
+    grid-column: 1/-1;
+  }
+  .contact-actions .btn {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+  .project .foot {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .plinks {
+    width: 100%;
+  }
+  .plink {
+    flex: 1;
+    justify-content: center;
+    white-space: nowrap;
+    padding: 12px 10px;
+  }
+  .facts div {
+    flex-direction: column;
+    gap: 3px;
+  }
+  .facts dd {
+    text-align: left;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  * {
+    transition: none !important;
+  }
+}

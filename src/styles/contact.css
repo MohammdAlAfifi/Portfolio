@@ -1,0 +1,63 @@
+/* Contact */
+.contact-band {
+  background:
+    radial-gradient(760px 420px at 50% -10%, rgba(201, 164, 92, 0.12), transparent 62%), var(--bg-2);
+  border-top: 1px solid var(--line);
+  text-align: center;
+  padding: 96px 0 88px;
+}
+.contact-band .no {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 19px;
+  color: var(--gold);
+}
+.contact-band h2 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(36px, 5.6vw, 58px);
+  line-height: 1.12;
+  margin: 14px auto 18px;
+  max-width: 14em;
+}
+.contact-band h2 .ital {
+  font-style: italic;
+  color: var(--gold-2);
+}
+.contact-band p {
+  color: var(--ink-2);
+  max-width: 36em;
+  margin: 0 auto 38px;
+  font-size: 17px;
+}
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+.email-line {
+  margin-top: 30px;
+  font-size: 15px;
+  color: var(--ink-3);
+}
+.email-line button {
+  background: none;
+  border: none;
+  color: var(--gold-2);
+  font-size: 15px;
+  font-weight: 600;
+  padding: 8px 10px;
+  border-radius: 8px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: rgba(201, 164, 92, 0.4);
+  transition: text-decoration-color 0.25s;
+}
+.email-line button:hover {
+  text-decoration-color: var(--gold-2);
+}
+.copied {
+  color: #5ec98a;
+  font-weight: 600;
+}

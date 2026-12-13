@@ -1,0 +1,45 @@
+footer {
+  border-top: 1px solid var(--line);
+  padding: 34px 0 calc(34px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+}
+.foot-in {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 32px;
+  align-items: center;
+  justify-content: space-between;
+}
+.foot-in p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink-3);
+}
+.foot-in p .serif-it {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 16px;
+  color: var(--ink-2);
+}
+.foot-links {
+  display: flex;
+  gap: 6px;
+}
+.foot-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--ink-2);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 10px 14px;
+  border-radius: 8px;
+  transition: color 0.25s;
+}
+.foot-links a:hover {
+  color: var(--gold-2);
+}
+.foot-links svg {
+  width: 16px;
+  height: 16px;
+}
