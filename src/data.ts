@@ -21,14 +21,14 @@ export interface Profile {
 
 export const profile: Profile = {
   name: 'Mohammed Alafifi',
-  role: 'Front-End Developer',
-  positioning: 'I build calm, useful web products for real communities.',
+  role: 'Computer Engineering Student · Learning Front-End Development',
+  positioning: 'Learning to build calm, useful web products for real communities.',
   summary:
-    'Front-end developer and fourth-year Computer Engineering student at the Islamic University of Gaza. I am currently practicing front-end development with Next.js and TypeScript — and learning more with every new project.',
-  status: 'Open to opportunities',
+    'Fourth-year Computer Engineering student at the Islamic University of Gaza, still learning JavaScript and frameworks such as React and Next.js — practicing with every new project.',
+  status: 'Student · Learning & building',
   email: 'mohammedahmedalafifi@gmail.com',
   github: 'https://github.com/MohammdAlAfifi',
-  linkedin: 'https://www.linkedin.com/in/mohammed-alafifi-9b91a2456',
+  linkedin: 'https://www.linkedin.com/in/mohammed-a-alafifi/',
   location: 'Gaza, Palestine',
   university: 'Islamic University of Gaza',
 };
@@ -41,7 +41,7 @@ export interface HeroMeta {
 export const heroMeta: HeroMeta[] = [
   { value: 'Gaza, Palestine', label: 'Based in' },
   { value: 'Islamic University of Gaza', label: 'Computer Engineering' },
-  { value: 'Next.js · TypeScript', label: 'Core stack' },
+  { value: 'JavaScript · React · Next.js', label: 'Currently learning' },
 ];
 
 export interface Fact {
@@ -57,8 +57,16 @@ export const facts: Fact[] = [
     note: 'Computer Engineering — fourth year',
   },
   { term: 'Location', value: 'Gaza, Palestine' },
-  { term: 'Focus', value: 'Front-end development', note: 'Full-stack web applications' },
-  { term: 'Core stack', value: 'Next.js · TypeScript', note: 'React · PostgreSQL · Supabase' },
+  {
+    term: 'Focus',
+    value: 'Learning front-end development',
+    note: 'Practicing full-stack web applications',
+  },
+  {
+    term: 'Currently learning',
+    value: 'JavaScript · React · Next.js',
+    note: 'TypeScript · PostgreSQL · Supabase',
+  },
   { term: 'Languages', value: 'Arabic — native', note: 'English — Level 12, certified' },
 ];
 
@@ -78,6 +86,13 @@ export const education: Credential[] = [
     detail:
       'Engineering studies alongside front-end practice: Java, Python, SQL, and Git learned through coursework and projects.',
     period: 'In progress',
+  },
+  {
+    kind: 'Education',
+    title: 'General Secondary Education (Tawjihi) — Scientific Stream',
+    institution: 'Alkarmel Secondary Boys School',
+    detail: 'Completed the Scientific Stream with an average of 97.1%.',
+    period: '2022 – 2023',
   },
   {
     kind: 'Certification',
@@ -114,7 +129,7 @@ export interface SkillGroup {
 export const skillGroups: SkillGroup[] = [
   {
     title: 'Front-End',
-    blurb: 'Interfaces that are fast, clear, and pleasant to use.',
+    blurb: 'What I am currently learning and practicing.',
     skills: ['Next.js', 'React', 'TypeScript', 'JavaScript', 'HTML', 'CSS'],
   },
   {
@@ -124,7 +139,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     title: 'Data & Tools',
-    blurb: 'The layer behind the interface.',
+    blurb: 'Tools I am learning behind the interface.',
     skills: ['PostgreSQL', 'Supabase', 'Git', 'GitHub'],
   },
 ];
@@ -155,12 +170,12 @@ export interface Project {
 export const projects: Project[] = [
   {
     index: 'i.',
-    status: 'Project · Live',
+    status: 'Learning project · Live',
     title: 'CyberAwareGaza',
     context:
       'Academic institutions in Gaza need a practical way to understand how aware their people are of everyday cybersecurity risks — not a lecture, but something measurable and personal.',
     built:
-      'A bilingual cybersecurity awareness and risk-evaluation platform. Visitors work through a short set of realistic scenarios and receive a personalized result showing where their security awareness stands and where it can improve.',
+      'Built with assistance while learning: a bilingual cybersecurity awareness and risk-evaluation platform. Visitors work through a short set of realistic scenarios and receive a personalized result showing where their security awareness stands and where it can improve.',
     outcome:
       'Live and open to visitors in Arabic and English, designed for academic institutions in Gaza.',
     features: [
@@ -181,14 +196,14 @@ export const projects: Project[] = [
   },
   {
     index: 'ii.',
-    status: 'System · In practical use',
+    status: 'Private/internal system · In practical use',
     title: 'Electricity Usage Management System',
     context:
       'Weekly electricity meter readings — home use and water pumping — were tracked by hand, which made weekly totals slow to produce and hard to review.',
     built:
-      'An Arabic, right-to-left system for recording weekly meter readings and turning them into clear consumption summaries, with Excel exports for records and sharing.',
+      'Built with assistance while learning: an Arabic, right-to-left system for recording weekly meter readings and turning them into clear consumption summaries, with Excel exports for records and sharing.',
     outcome:
-      'Used in practice every week, replacing manual bookkeeping with a reliable, reviewable record.',
+      'Private/internal system — live link not publicly shared. Used in practice every week, replacing manual bookkeeping with a reliable, reviewable record.',
     features: [
       'Full Arabic RTL interface',
       'Weekly readings for home use and water pumping',
@@ -196,6 +211,6 @@ export const projects: Project[] = [
       'Excel exports for records and sharing',
     ],
     stack: ['Arabic RTL', 'Weekly records', 'Excel export'],
-    links: [{ label: 'Live system', href: 'https://alafifi.vercel.app', kind: 'live' }],
+    links: [],
   },
 ];

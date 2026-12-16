@@ -45,11 +45,11 @@ export default function Contact() {
       <div className="wrap">
         <span className="no reveal">04 — Contact</span>
         <h2 id="contact-title" className="reveal d1">
-          Let&rsquo;s build something <span className="ital">useful</span> together.
+          Let&rsquo;s <span className="ital">connect</span>.
         </h2>
         <p className="reveal d2">
-          I am open to opportunities and collaborations in front-end and full-stack web development.
-          The fastest way to reach me is by email.
+          I am a student learning front-end and full-stack web development. The fastest way to reach
+          me is by email.
         </p>
         <div className="contact-actions reveal d2">
           <a className="btn btn-gold" href={`mailto:${profile.email}`}>

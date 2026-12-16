@@ -5,7 +5,7 @@ export default function Skills() {
   return (
     <section id="skills" className="skills-band" aria-labelledby="skills-title">
       <div className="wrap">
-        <SectionHead number="02" title="Skills" note="What I work with" id="skills-title" />
+        <SectionHead number="02" title="Skills" note="What I am learning" id="skills-title" />
         <div className="skill-groups">
           {skillGroups.map((group, i) => (
             <div key={group.title} className={`skill-group reveal${i ? ` d${i}` : ''}`}>

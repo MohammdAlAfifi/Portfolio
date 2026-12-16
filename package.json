@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Personal portfolio of Mohammed Alafifi \u2014 front-end developer and Computer Engineering student at IUG.",
+  "description": "Personal portfolio of Mohammed Alafifi \u2014 Computer Engineering student learning front-end development at IUG.",
   "homepage": "https://mohammdalafifi.github.io/Portfolio/",
   "scripts": {
     "dev": "vite",

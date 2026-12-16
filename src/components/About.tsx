@@ -10,11 +10,11 @@ export default function About() {
           <div className="reveal">
             <p>
               I am a <strong>fourth-year Computer Engineering student</strong> at the Islamic
-              University of Gaza and a front-end developer learning to build complete, full-stack
-              web applications — from the interface a person touches to the database behind it.
+              University of Gaza, still learning JavaScript and frameworks such as React and Next.js
+              while practicing how complete, full-stack web applications are built.
             </p>
             <p>
-              My work so far has been shaped by{' '}
+              My projects so far — built with assistance while learning — have been shaped by{' '}
               <span className="serif-it">real needs around me</span>: a bilingual platform that
               helps academic institutions in Gaza understand their cybersecurity risk, and an Arabic
               system that replaced manual weekly electricity bookkeeping with clear summaries and
@@ -23,9 +23,9 @@ export default function About() {
             </p>
             <p>
               Alongside my studies I have learned <strong>Java, Python, SQL, and Git</strong>. I am
-              currently practicing front-end development and continuously learning, improving over
-              time with React, Next.js, and TypeScript — with every new project, I aim to deepen my
-              skills and build something better than the last.
+              still in the learning phase with JavaScript and its frameworks; I have not mastered
+              them yet, and I improve with every new project, aiming to build something better than
+              the last.
             </p>
           </div>
           <dl className="facts reveal d1">
