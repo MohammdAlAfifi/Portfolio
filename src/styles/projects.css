@@ -4,16 +4,13 @@
   grid-template-columns: 88px 1fr;
   gap: 8px 36px;
   border: 1px solid var(--line);
-  border-radius: 22px;
-  padding: 44px;
-  background: linear-gradient(180deg, var(--panel-2), var(--panel));
+  border-radius: 16px;
+  padding: 40px;
+  background: var(--panel);
   margin-bottom: 28px;
   position: relative;
   overflow: hidden;
-  transition:
-    border-color 0.35s,
-    transform 0.35s,
-    box-shadow 0.35s;
+  transition: border-color 0.18s var(--ease);
 }
 .project::before {
   content: '';
@@ -22,36 +19,35 @@
   left: 0;
   right: 0;
   height: 2px;
-  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  background: var(--gold);
   opacity: 0;
   transition: opacity 0.35s;
 }
 .project:hover {
   border-color: rgba(201, 164, 92, 0.4);
-  transform: translateY(-3px);
-  box-shadow: 0 24px 48px -24px rgba(0, 0, 0, 0.65);
 }
 .project:hover::before {
   opacity: 1;
 }
 .project .idx {
   font-family: var(--serif);
-  font-style: italic;
+  font-style: normal;
   font-size: 44px;
   line-height: 1;
   color: var(--gold);
   padding-top: 6px;
 }
 .project .tag {
+  font-family: var(--mono);
   display: inline-block;
   font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
   color: var(--gold-2);
   background: var(--gold-dim);
   border: 1px solid rgba(201, 164, 92, 0.35);
-  border-radius: 999px;
+  border-radius: 6px;
   padding: 5px 13px;
   margin-bottom: 16px;
 }
@@ -69,10 +65,11 @@
   margin: 0 0 26px;
 }
 .case dt {
+  font-family: var(--mono);
   font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
   color: var(--gold-2);
   margin-bottom: 8px;
 }
@@ -129,7 +126,7 @@
   font-weight: 500;
   color: var(--ink-3);
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 6px;
   padding: 5px 12px;
 }
 .plinks {
@@ -145,10 +142,9 @@
   font-size: 14.5px;
   font-weight: 600;
   padding: 11px 20px;
-  border-radius: 999px;
+  border-radius: 6px;
   transition:
-    transform 0.25s,
-    filter 0.25s,
+    background-color 0.18s cubic-bezier(0.22, 1, 0.36, 1),
     border-color 0.25s;
 }
 .plink svg {
@@ -156,12 +152,11 @@
   height: 15px;
 }
 .plink.live {
-  background: linear-gradient(180deg, var(--gold-2), var(--gold));
+  background: var(--gold);
   color: #171208;
 }
 .plink.live:hover {
-  filter: brightness(1.07);
-  transform: translateY(-2px);
+  background: var(--gold-2);
 }
 .plink.code {
   border: 1px solid var(--line-strong);
@@ -169,5 +164,4 @@
 }
 .plink.code:hover {
   border-color: var(--gold);
-  transform: translateY(-2px);
 }

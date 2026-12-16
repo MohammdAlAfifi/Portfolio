@@ -1,14 +1,13 @@
 /* Contact */
 .contact-band {
-  background:
-    radial-gradient(760px 420px at 50% -10%, rgba(201, 164, 92, 0.12), transparent 62%), var(--bg-2);
+  background: var(--bg-2);
   border-top: 1px solid var(--line);
   text-align: center;
   padding: 96px 0 88px;
 }
 .contact-band .no {
   font-family: var(--serif);
-  font-style: italic;
+  font-style: normal;
   font-size: 19px;
   color: var(--gold);
 }
@@ -21,7 +20,7 @@
   max-width: 14em;
 }
 .contact-band h2 .ital {
-  font-style: italic;
+  font-style: normal;
   color: var(--gold-2);
 }
 .contact-band p {

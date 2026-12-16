@@ -22,7 +22,7 @@ export interface Profile {
 export const profile: Profile = {
   name: 'Mohammed Alafifi',
   role: 'Computer Engineering Student · Learning Front-End Development',
-  positioning: 'Learning to build calm, useful web products for real communities.',
+  positioning: 'Learning web development in Gaza, one useful project at a time.',
   summary:
     'Fourth-year Computer Engineering student at the Islamic University of Gaza, still learning JavaScript and frameworks such as React and Next.js — practicing with every new project.',
   status: 'Student · Learning & building',

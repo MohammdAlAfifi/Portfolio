@@ -1,15 +1,15 @@
 /* Design tokens — see PLAN.md. Section styles consume these, not raw values. */
 :root {
   /* Color */
-  --bg: #0a0d12;
-  --bg-2: #0e1219;
-  --panel: #11161f;
-  --panel-2: #141b26;
+  --bg: #12110f;
+  --bg-2: #161513;
+  --panel: #1c1a18;
+  --panel-2: #262421;
   --line: rgba(226, 232, 240, 0.1);
   --line-strong: rgba(226, 232, 240, 0.18);
-  --ink: #eceff4;
-  --ink-2: #aeb8c6;
-  --ink-3: #8b96a8;
+  --ink: #efe9de;
+  --ink-2: #aaa398;
+  --ink-3: #8a847a;
   --gold: #c9a45c;
   --gold-2: #e2c384;
   --gold-dim: rgba(201, 164, 92, 0.14);
@@ -34,7 +34,9 @@
   --space-8: 4rem;
   --section-pad: 5.25rem;
   --max: 1120px;
-  --radius: 18px;
+  --radius: 16px;
+  --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 * {
@@ -75,7 +77,7 @@ button {
 .wrap {
   max-width: var(--max);
   margin: 0 auto;
-  padding: 0 28px;
+  padding: 0 32px;
 }
 
 /* Keyboard focus is always visible; mouse focus stays quiet. */
@@ -91,7 +93,7 @@ button {
   top: -100px;
   z-index: 100;
   padding: 10px 18px;
-  border-radius: 999px;
+  border-radius: 10px;
   background: var(--gold);
   color: #171208;
   font-weight: 600;

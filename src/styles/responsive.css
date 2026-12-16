@@ -17,6 +17,9 @@
   .credential-grid {
     grid-template-columns: 1fr;
   }
+  .credential:first-child {
+    grid-column: auto;
+  }
   .case {
     grid-template-columns: 1fr;
     gap: 18px;
@@ -26,7 +29,7 @@
   }
   .project {
     grid-template-columns: 1fr;
-    padding: 34px 26px;
+    padding: 32px 24px;
     gap: 6px;
   }
   .project .idx {

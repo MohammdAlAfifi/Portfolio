@@ -16,7 +16,7 @@ footer {
 }
 .foot-in p .serif-it {
   font-family: var(--serif);
-  font-style: italic;
+  font-style: normal;
   font-size: 16px;
   color: var(--ink-2);
 }

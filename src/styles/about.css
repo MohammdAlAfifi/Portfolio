@@ -15,7 +15,7 @@
 }
 .about-grid p .serif-it {
   font-family: var(--serif);
-  font-style: italic;
+  font-style: normal;
   font-size: 1.12em;
   color: var(--gold-2);
 }
@@ -31,9 +31,10 @@
   border-bottom: 1px solid var(--line);
 }
 .facts dt {
+  font-family: var(--mono);
   font-size: 13px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  text-transform: none;
   color: var(--ink-3);
   padding-top: 3px;
   white-space: nowrap;
