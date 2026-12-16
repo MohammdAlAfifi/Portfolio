@@ -7,8 +7,11 @@ what he can build, and how to reach him — then back that up with real work.
 Reference points for restraint and structure: Brittany Chiang's one-page
 portfolio (clear sections, selected work, obvious contact) and the minimalism
 of Lee Robinson / Paco Coursey (typography and spacing do the work, motion is
-quiet). The visual identity stays Mohammed's own: formal dark theme, gold
-accent, serif display type.
+quiet). The visual identity is Mohammed's own: an engineering blueprint on paper —
+off-white ground, slate ink, one engineering-blue accent, mono schematic
+labels. Identity anchors are his real record: Computer Engineering at IUG,
+Gaza, Arabic/English bilingual work, and his certificates (AI with the IEEE
+Student Branch, ICDL, English Level 12, Tawjihi Scientific 97.1%).
 
 ## Audience
 
@@ -22,13 +25,13 @@ accent, serif display type.
 
 One line, stated in the hero and repeated nowhere verbatim:
 
-> Front-end developer building calm, useful web products for real
-> communities — currently practicing, and learning more with every project.
+> Computer engineering, applied to the web.
 
 Supporting facts (all verified, nothing invented): fourth-year Computer
 Engineering student at the Islamic University of Gaza; based in Gaza,
-Palestine; core stack Next.js + TypeScript; Arabic native, English certified
-Level 12 (Excellent).
+Palestine; foundations Java, Python, SQL, Git; learning JavaScript, React,
+Next.js; Arabic native, English certified Level 12 (Excellent); projects
+built with assistance while learning.
 
 ## Sitemap (single page, anchored sections)
 
@@ -76,16 +79,16 @@ one object in `data.ts`, not new markup.
 Tokens are CSS custom properties in `src/styles/global.css`; section styles
 consume tokens, never raw values, for anything repeated.
 
-- **Color**: near-black blue background (`--bg`), layered panels
-  (`--panel`, `--panel-2`), hairline borders (`--line`), three ink levels
-  (`--ink`, `--ink-2`, `--ink-3`), one accent: gold (`--gold`, `--gold-2`,
-  `--gold-dim`). Gold is for emphasis and interaction, not decoration.
-- **Type**: Newsreader (serif) for display/headings and italic accents;
-  Public Sans for UI/body. Scale via tokens: `--text-xs` … `--text-xl`,
+- **Color**: paper off-white background (`--bg`), white panels, hairline
+  borders (`--line`), three slate ink levels (`--ink`, `--ink-2`, `--ink-3`),
+  one accent: engineering blue (`--accent`). No gold, no gradients/glow;
+  faint blueprint grid in the hero only.
+- **Type**: Public Sans for display/UI/body; IBM Plex Mono for schematic
+  labels ([01] sections, P-01 projects, fig. 01 portrait). Scale via tokens: `--text-xs` … `--text-xl`,
   display sizes with `clamp()`. Body 16.5px / 1.65 line-height.
 - **Spacing**: 4px-based scale (`--space-1` … `--space-8`); section rhythm
   `--section-pad`; content max-width `--max` (1120px).
-- **Radius**: `--radius` for cards, pill radius for buttons/tags.
+- **Radius**: small 4–6px corners throughout; no pills.
 - **Motion**: one reveal pattern (fade + 18px rise, 0.7s, small stagger),
   hover lifts ≤3px, underline grow on nav links. Nothing loops, nothing
   parallaxes. `prefers-reduced-motion` disables all of it.
@@ -117,7 +120,7 @@ semantic HTML that would read correctly with JS disabled after hydration.
 
 - [x] Skip-to-content link; `header` / `main` / `footer` landmarks;
       sections labelled by their headings (`aria-labelledby`).
-- [x] Visible `:focus-visible` ring (gold, offset) on every interactive
+- [x] Visible `:focus-visible` ring (accent blue, offset) on every interactive
       element; full keyboard path through nav, CTAs, project links.
 - [x] Touch targets ≥ 44px; text contrast: body ink on bg ≥ 7:1,
       secondary ink ≥ 4.5:1.

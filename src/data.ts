@@ -21,11 +21,11 @@ export interface Profile {
 
 export const profile: Profile = {
   name: 'Mohammed Alafifi',
-  role: 'Computer Engineering Student · Learning Front-End Development',
-  positioning: 'Learning web development in Gaza, one useful project at a time.',
+  role: 'Computer Engineering · Web Development',
+  positioning: 'Computer engineering, applied to the web.',
   summary:
-    'Fourth-year Computer Engineering student at the Islamic University of Gaza, still learning JavaScript and frameworks such as React and Next.js — practicing with every new project.',
-  status: 'Student · Learning & building',
+    'Fourth-year Computer Engineering student at the Islamic University of Gaza. My foundations are Java, Python, SQL, and Git; right now I am learning JavaScript, React, and Next.js by building bilingual, data-driven web systems.',
+  status: 'Fourth year · Islamic University of Gaza',
   email: 'mohammedahmedalafifi@gmail.com',
   github: 'https://github.com/MohammdAlAfifi',
   linkedin: 'https://www.linkedin.com/in/mohammed-a-alafifi/',
@@ -40,7 +40,9 @@ export interface HeroMeta {
 
 export const heroMeta: HeroMeta[] = [
   { value: 'Gaza, Palestine', label: 'Based in' },
+  { value: 'Arabic · English Level 12', label: 'Languages' },
   { value: 'Islamic University of Gaza', label: 'Computer Engineering' },
+  { value: 'Java · Python · SQL · Git', label: 'Foundations' },
   { value: 'JavaScript · React · Next.js', label: 'Currently learning' },
 ];
 
@@ -59,8 +61,8 @@ export const facts: Fact[] = [
   { term: 'Location', value: 'Gaza, Palestine' },
   {
     term: 'Focus',
-    value: 'Learning front-end development',
-    note: 'Practicing full-stack web applications',
+    value: 'Web development',
+    note: 'Interfaces, data, and exports',
   },
   {
     term: 'Currently learning',
@@ -68,6 +70,16 @@ export const facts: Fact[] = [
     note: 'TypeScript · PostgreSQL · Supabase',
   },
   { term: 'Languages', value: 'Arabic — native', note: 'English — Level 12, certified' },
+  {
+    term: 'Certificates',
+    value: 'AI · ICDL · English 12',
+    note: 'IEEE Student Branch · CSCED · Smart Center',
+  },
+  {
+    term: 'Tawjihi',
+    value: 'Scientific Stream — 97.1%',
+    note: 'Alkarmel Secondary Boys School, 2023',
+  },
 ];
 
 export interface Credential {
@@ -128,19 +140,19 @@ export interface SkillGroup {
 
 export const skillGroups: SkillGroup[] = [
   {
-    title: 'Front-End',
-    blurb: 'What I am currently learning and practicing.',
-    skills: ['Next.js', 'React', 'TypeScript', 'JavaScript', 'HTML', 'CSS'],
+    title: 'Web — learning now',
+    blurb: 'JavaScript and its frameworks, learned by building real pages and systems.',
+    skills: ['JavaScript', 'React', 'Next.js', 'TypeScript', 'HTML', 'CSS'],
   },
   {
-    title: 'Languages',
-    blurb: 'Foundations from my engineering studies.',
-    skills: ['Java', 'Python', 'SQL', 'TypeScript'],
+    title: 'Engineering foundations',
+    blurb: 'Programming and data basics from my Computer Engineering studies.',
+    skills: ['Java', 'Python', 'SQL', 'Git'],
   },
   {
-    title: 'Data & Tools',
-    blurb: 'Tools I am learning behind the interface.',
-    skills: ['PostgreSQL', 'Supabase', 'Git', 'GitHub'],
+    title: 'Data & tools',
+    blurb: 'Storing records, querying them, and shipping the result.',
+    skills: ['PostgreSQL', 'Supabase', 'GitHub', 'Excel export', 'Arabic RTL'],
   },
 ];
 
@@ -169,7 +181,7 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    index: 'i.',
+    index: 'P-01',
     status: 'Learning project · Live',
     title: 'CyberAwareGaza',
     context:
@@ -195,7 +207,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    index: 'ii.',
+    index: 'P-02',
     status: 'Private/internal system · In practical use',
     title: 'Electricity Usage Management System',
     context:
@@ -210,7 +222,7 @@ export const projects: Project[] = [
       'Consumption summaries per week',
       'Excel exports for records and sharing',
     ],
-    stack: ['Arabic RTL', 'Weekly records', 'Excel export'],
+    stack: ['Next.js', 'TypeScript', 'Supabase', 'Arabic RTL', 'Excel export'],
     links: [],
   },
 ];

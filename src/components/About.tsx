@@ -5,27 +5,28 @@ export default function About() {
   return (
     <section id="about" aria-labelledby="about-title">
       <div className="wrap">
-        <SectionHead number="01" title="About" note="Who I am" id="about-title" />
+        <SectionHead number="01" title="About" note="IUG · Gaza · certificates" id="about-title" />
         <div className="about-grid">
           <div className="reveal">
             <p>
-              I am a <strong>fourth-year Computer Engineering student</strong> at the Islamic
-              University of Gaza, still learning JavaScript and frameworks such as React and Next.js
-              while practicing how complete, full-stack web applications are built.
+              I study <strong>Computer Engineering</strong> at the Islamic University of Gaza —
+              fourth year now. The degree gave me the foundations:{' '}
+              <strong>Java, Python, SQL, and Git</strong>. Web development is where I apply them,
+              and I am still learning JavaScript and frameworks such as React and Next.js.
             </p>
             <p>
-              My projects so far — built with assistance while learning — have been shaped by{' '}
-              <span className="serif-it">real needs around me</span>: a bilingual platform that
-              helps academic institutions in Gaza understand their cybersecurity risk, and an Arabic
-              system that replaced manual weekly electricity bookkeeping with clear summaries and
-              exports. I care about software that is calm, precise, and genuinely useful to the
-              people who rely on it.
+              So far that has meant two working systems, both built with assistance while learning:
+              a bilingual Arabic/English platform that measures cybersecurity awareness for academic
+              institutions in Gaza, and an Arabic right-to-left system that turned weekly
+              electricity readings into summaries and Excel exports. Different problems, same
+              pattern — take messy real-world data and make it clear.
             </p>
             <p>
-              Alongside my studies I have learned <strong>Java, Python, SQL, and Git</strong>. I am
-              still in the learning phase with JavaScript and its frameworks; I have not mastered
-              them yet, and I improve with every new project, aiming to build something better than
-              the last.
+              The certificates below are part of the same story: an AI training course with the IEEE
+              Student Branch, ICDL computer skills, and English up to Level 12 — which is why my
+              projects work in Arabic and English, not just one of them. I have not mastered the web
+              stack yet, and this page does not pretend otherwise. Each project is practice with a
+              real user at the end of it, and each one teaches me something the last one did not.
             </p>
           </div>
           <dl className="facts reveal d1">

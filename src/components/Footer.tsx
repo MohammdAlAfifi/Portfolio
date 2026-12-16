@@ -6,7 +6,7 @@ export default function Footer() {
     <footer>
       <div className="wrap foot-in">
         <p>
-          <span className="serif-it">{profile.name}</span> &nbsp;·&nbsp; {profile.location}
+          {profile.name} &nbsp;·&nbsp; {profile.location}
         </p>
         <div className="foot-links">
           <a href={profile.github}>

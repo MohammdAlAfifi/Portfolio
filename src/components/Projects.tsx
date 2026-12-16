@@ -6,7 +6,7 @@ export default function Projects() {
   return (
     <section id="projects" aria-labelledby="projects-title">
       <div className="wrap">
-        <SectionHead number="03" title="Projects" note="Selected work" id="projects-title" />
+        <SectionHead number="03" title="Projects" note="Built while learning" id="projects-title" />
         {projects.map((project) => (
           <article key={project.title} className="project reveal">
             <div className="idx" aria-hidden="true">

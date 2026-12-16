@@ -13,12 +13,12 @@ export default function Hero() {
           <h1 className="reveal in d1">
             Mohammed
             <br />
-            Alafifi<span className="ital">.</span>
+            Alafifi
           </h1>
           <p className="positioning reveal in d2">{profile.positioning}</p>
           <p className="role reveal in d2">{profile.summary}</p>
           <div className="hero-actions reveal in d3">
-            <a className="btn btn-gold" href="#projects">
+            <a className="btn btn-primary" href="#projects">
               View projects
               <ArrowDownIcon />
             </a>
@@ -55,7 +55,7 @@ export default function Hero() {
           </div>
           <figcaption>
             Mohammed Alafifi
-            <span>Computer Engineering · IUG</span>
+            <span>fig. 01 — Computer Engineering, IUG</span>
           </figcaption>
         </figure>
       </div>
