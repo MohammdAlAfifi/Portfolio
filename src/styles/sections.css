@@ -9,7 +9,7 @@ section {
 }
 .sec-head .no {
   font-family: var(--mono);
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 600;
   color: var(--accent);
 }
@@ -22,7 +22,7 @@ section {
 .sec-head h2 {
   font-weight: 700;
   letter-spacing: -0.02em;
-  font-size: clamp(29px, 3.8vw, 40px);
+  font-size: clamp(1.8125rem, 3.8vw, 2.5rem);
   line-height: 1.1;
   margin: 0;
 }
@@ -34,7 +34,7 @@ section {
 }
 .sec-head .note {
   font-family: var(--mono);
-  font-size: 12.5px;
+  font-size: 0.78125rem;
   color: var(--ink-3);
   white-space: nowrap;
 }

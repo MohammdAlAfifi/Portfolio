@@ -6,14 +6,14 @@
 }
 .contact-band .no {
   font-family: var(--mono);
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 600;
   color: var(--accent);
 }
 .contact-band h2 {
   font-weight: 800;
   letter-spacing: -0.02em;
-  font-size: clamp(36px, 5.4vw, 56px);
+  font-size: clamp(2.25rem, 5.4vw, 3.5rem);
   line-height: 1.1;
   margin: 14px auto 18px;
   max-width: 14em;
@@ -22,7 +22,7 @@
   color: var(--ink-2);
   max-width: 36em;
   margin: 0 auto 36px;
-  font-size: 17px;
+  font-size: 1.0625rem;
 }
 .contact-actions {
   display: flex;
@@ -32,14 +32,14 @@
 }
 .email-line {
   margin-top: 28px;
-  font-size: 15px;
+  font-size: 0.9375rem;
   color: var(--ink-3);
 }
 .email-line button {
   background: none;
   border: none;
   color: var(--accent-2);
-  font-size: 15px;
+  font-size: 0.9375rem;
   font-weight: 600;
   padding: 8px 10px;
   border-radius: 4px;

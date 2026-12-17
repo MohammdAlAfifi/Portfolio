@@ -65,7 +65,6 @@ footer without scrolling.
   - `built` — what was actually built.
   - `outcome` — current status / who it serves. Qualitative only; no
     invented numbers.
-  - `features[]` — key features or decisions worth naming.
   - `stack[]` — tech tags.
   - `links[]` — live site and/or source, same-tab anchors.
   - Privacy rule: the electricity system is described at system level only —
@@ -82,10 +81,13 @@ consume tokens, never raw values, for anything repeated.
 - **Color**: paper off-white background (`--bg`), white panels, hairline
   borders (`--line`), three slate ink levels (`--ink`, `--ink-2`, `--ink-3`),
   one accent: engineering blue (`--accent`). No gold, no gradients/glow;
-  faint blueprint grid in the hero only.
+  faint blueprint grid in the hero only. A semantic dark variant follows
+  `prefers-color-scheme`; there is no manual theme toggle.
 - **Type**: Public Sans for display/UI/body; IBM Plex Mono for schematic
   labels ([01] sections, P-01 projects, fig. 01 portrait). Scale via tokens: `--text-xs` … `--text-xl`,
-  display sizes with `clamp()`. Body 16.5px / 1.65 line-height.
+  display sizes with `clamp()`, all font sizes in `rem` for text scaling.
+  Body 1.03125rem / 1.65 line-height. Mono is reserved for schematic
+  annotations, section/project indexes, tags, and stack labels.
 - **Spacing**: 4px-based scale (`--space-1` … `--space-8`); section rhythm
   `--section-pad`; content max-width `--max` (1120px).
 - **Radius**: small 4–6px corners throughout; no pills.
@@ -102,7 +104,7 @@ src/
   data.ts             typed content model (single source of truth)
   hooks/useReveal.ts  IntersectionObserver reveal; content visible by default
   components/
-    Header.tsx  Hero.tsx  About.tsx  Skills.tsx
+    Header.tsx  Hero.tsx  About.tsx  Skills.tsx  ProjectVisual.tsx
     Projects.tsx  Contact.tsx  Footer.tsx
     SectionHead.tsx   numbered section heading
     Icons.tsx         inline SVG icons (no icon font/library)
@@ -123,7 +125,7 @@ semantic HTML that would read correctly with JS disabled after hydration.
 - [x] Visible `:focus-visible` ring (accent blue, offset) on every interactive
       element; full keyboard path through nav, CTAs, project links.
 - [x] Touch targets ≥ 44px; text contrast: body ink on bg ≥ 7:1,
-      secondary ink ≥ 4.5:1.
+      secondary and tertiary ink ≥ 4.5:1 in light and dark.
 - [x] `prefers-reduced-motion`: no reveal offset, no smooth scroll,
       no transitions.
 - [x] Meaningful `alt` on the portrait; decorative SVGs `aria-hidden`;

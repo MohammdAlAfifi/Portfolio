@@ -1,6 +1,7 @@
 import { projects } from '../data';
 import { ArrowUpRightIcon, GitHubIcon } from './Icons';
 import SectionHead from './SectionHead';
+import ProjectVisual from './ProjectVisual';
 
 export default function Projects() {
   return (
@@ -15,6 +16,7 @@ export default function Projects() {
             <div>
               <span className="tag">{project.status}</span>
               <h3>{project.title}</h3>
+              <ProjectVisual title={project.title} />
 
               <dl className="case">
                 <div>
@@ -30,12 +32,6 @@ export default function Projects() {
                   <dd>{project.outcome}</dd>
                 </div>
               </dl>
-
-              <ul className="features" aria-label={`${project.title} key features`}>
-                {project.features.map((f) => (
-                  <li key={f}>{f}</li>
-                ))}
-              </ul>
 
               <div className="foot">
                 <ul className="stack" aria-label={`${project.title} tech stack`}>

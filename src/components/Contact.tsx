@@ -45,7 +45,7 @@ export default function Contact() {
       <div className="wrap">
         <span className="no reveal">04 — Contact</span>
         <h2 id="contact-title" className="reveal d1">
-          Write to me.
+          Contact me
         </h2>
         <p className="reveal d2">
           Questions about my projects, my studies, or learning web development — email reaches me

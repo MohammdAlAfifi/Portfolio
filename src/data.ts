@@ -39,9 +39,7 @@ export interface HeroMeta {
 }
 
 export const heroMeta: HeroMeta[] = [
-  { value: 'Gaza, Palestine', label: 'Based in' },
   { value: 'Arabic · English Level 12', label: 'Languages' },
-  { value: 'Islamic University of Gaza', label: 'Computer Engineering' },
   { value: 'Java · Python · SQL · Git', label: 'Foundations' },
   { value: 'JavaScript · React · Next.js', label: 'Currently learning' },
 ];
@@ -173,8 +171,6 @@ export interface Project {
   built: string;
   /** Current status / who it serves. Qualitative only. */
   outcome: string;
-  /** Key features or decisions worth naming. */
-  features: string[];
   stack: string[];
   links: ProjectLink[];
 }
@@ -187,15 +183,9 @@ export const projects: Project[] = [
     context:
       'Academic institutions in Gaza need a practical way to understand how aware their people are of everyday cybersecurity risks — not a lecture, but something measurable and personal.',
     built:
-      'Built with assistance while learning: a bilingual cybersecurity awareness and risk-evaluation platform. Visitors work through a short set of realistic scenarios and receive a personalized result showing where their security awareness stands and where it can improve.',
+      'Built with assistance while learning: a bilingual cybersecurity awareness and risk-evaluation platform. Visitors work through eight realistic scenarios and receive a personalized result showing where their security awareness stands and where it can improve.',
     outcome:
       'Live and open to visitors in Arabic and English, designed for academic institutions in Gaza.',
-    features: [
-      'Bilingual experience, Arabic and English',
-      '8 scenario-based questions',
-      'Personalized risk result for each visitor',
-      'Designed for academic institutions in Gaza',
-    ],
     stack: ['Next.js', 'TypeScript', 'PostgreSQL', 'Supabase'],
     links: [
       { label: 'Live site', href: 'https://cyberawaregaza.vercel.app', kind: 'live' },
@@ -216,12 +206,6 @@ export const projects: Project[] = [
       'Built with assistance while learning: an Arabic, right-to-left system for recording weekly meter readings and turning them into clear consumption summaries, with Excel exports for records and sharing.',
     outcome:
       'Private/internal system — live link not publicly shared. Used in practice every week, replacing manual bookkeeping with a reliable, reviewable record.',
-    features: [
-      'Full Arabic RTL interface',
-      'Weekly readings for home use and water pumping',
-      'Consumption summaries per week',
-      'Excel exports for records and sharing',
-    ],
     stack: ['Next.js', 'TypeScript', 'Supabase', 'Arabic RTL', 'Excel export'],
     links: [],
   },

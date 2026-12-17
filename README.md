@@ -31,7 +31,7 @@ practicing with every new project; projects were built with assistance while lea
     ├── components/
     │   ├── Header.tsx  Hero.tsx  About.tsx  Skills.tsx
     │   ├── Projects.tsx  Contact.tsx  Footer.tsx
-    │   ├── SectionHead.tsx  Icons.tsx
+    │   ├── SectionHead.tsx  Icons.tsx  ProjectVisual.tsx
     └── styles/             # global, nav, hero, sections, about,
                             # certification, skills, projects, contact,
                             # footer, reveal, responsive
@@ -44,6 +44,13 @@ practicing with every new project; projects were built with assistance while lea
 - **Electricity Usage Management System** — Arabic RTL system for weekly home-use and
   water-pumping electricity readings, summaries, and Excel exports. Private/internal
   system — live link not publicly shared.
+
+## Version 1.1.0
+
+Apple HIG-informed accessibility and craft pass: corrected small-text contrast,
+system dark appearance, mobile section menu, 44px touch targets, scalable `rem`
+type, reduced repetition, consistent contact naming, and anonymized project
+schematics (no private electricity data or live link).
 
 ## Development
 

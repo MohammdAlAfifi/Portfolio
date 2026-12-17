@@ -16,12 +16,12 @@
 }
 .skill-group h3 {
   font-weight: 700;
-  font-size: 20px;
+  font-size: 1.25rem;
   margin: 0 0 6px;
 }
 .skill-group p {
   margin: 0 0 20px;
-  font-size: 14.5px;
+  font-size: 0.90625rem;
   color: var(--ink-3);
 }
 .chips {
@@ -34,7 +34,7 @@
 }
 .chips li {
   font-family: var(--mono);
-  font-size: 13px;
+  font-size: 0.8125rem;
   font-weight: 500;
   color: var(--ink);
   border: 1px solid var(--line-strong);
