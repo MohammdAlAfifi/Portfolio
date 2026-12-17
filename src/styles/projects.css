@@ -159,3 +159,7 @@
   font-size: 0.78125rem;
   color: var(--ink-3);
 }
+
+.project-visual .visual-small {
+  font-size: 11px;
+}

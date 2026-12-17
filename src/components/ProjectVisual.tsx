@@ -32,7 +32,7 @@ export default function ProjectVisual({ title }: ProjectVisualProps) {
             <text x="620" y="122">
               XLS
             </text>
-            <text x="616" y="148">
+            <text className="visual-small" x="612" y="148">
               EXPORT
             </text>
           </>
